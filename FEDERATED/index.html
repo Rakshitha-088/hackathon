@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Federated Learning Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    🔐 Federated Learning Healthcare Dashboard
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>💡 About</h2>
+        <p>
+            This platform demonstrates secure federated learning where hospitals
+            train AI models locally without sharing patient data.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>⚙️ How It Works</h2>
+        <ul>
+            <li>Hospitals train models locally</li>
+            <li>Only model updates are shared</li>
+            <li>Central server aggregates updates</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>📊 Privacy vs Accuracy</h2>
+
+        <label>Privacy Level</label>
+        <input type="range" id="slider" min="1" max="100" value="50">
+
+        <p>Accuracy: <span id="accuracy">75</span>%</p>
+        <p>Risk: <span id="risk">30</span>%</p>
+
+        <div class="bar" id="bar"></div>
+    </div>
+
+    <div class="card">
+        <h2>🏥 Simulation</h2>
+
+        <button onclick="startTraining()">Start Training</button>
+
+        <div id="log"></div>
+    </div>
+
+    <div class="card">
+        <h2>🔐 Security Features</h2>
+        <ul>
+            <li>End-to-End Encryption</li>
+            <li>Differential Privacy</li>
+            <li>Secure Aggregation</li>
+        </ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
